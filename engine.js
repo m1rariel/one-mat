@@ -76,12 +76,17 @@ export function run(level, mat = null) {
 
 // Reroute a proven puzzle while preserving shared rows and descents.
 export function daily(date) {
-  let seed = Math.imul(Date.parse(date + 'T00:00:00Z') / 86400000, 2654435761)
+  const day = Date.parse(date + 'T00:00:00Z') / 86400000
+  let seed = Math.imul(day, 2654435761)
   function pick(options) {
     seed = (Math.imul(1664525, seed) + 1013904223) >>> 0
     return options[Math.floor(seed / 4294967296 * options.length)]
   }
-  const base = pick(levels.slice(12))
+  // Retain published puzzles. Afterwards a step of 17 visits every one of
+  // the 24 bases before repeating. Only the layout uses the daily seed.
+  const pool = levels.slice(12)
+  const elapsed = day - Date.UTC(2026, 11, 30) / 86400000
+  const base = elapsed <= 0 ? pick(pool) : pool[elapsed * 17 % pool.length]
   const p = [], r = []
   let a = 0, b = 2
   for (let row = 0; row < base.p.length; row++) {
