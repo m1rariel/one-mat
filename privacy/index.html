@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6fbff">
+<meta name="description" content="Как игра «Один коврик» хранит прогресс и как удалить данные. One Mat privacy policy.">
+<title>Политика конфиденциальности · Один коврик</title>
+<link rel="canonical" href="https://m1rariel.github.io/one-mat/privacy/">
+<link rel="icon" href="../icon-192.png">
+<script>
+function showLanguage() {
+  const en = location.hash === '#en'
+  document.documentElement.lang = en ? 'en' : 'ru'
+  document.documentElement.classList.add('translated')
+  document.title = en ? 'Privacy policy · One Mat' : 'Политика конфиденциальности · Один коврик'
+}
+showLanguage()
+window.addEventListener('hashchange', () => {
+  showLanguage()
+  window.scrollTo(0, 0)
+})
+</script>
+<style>
+@font-face{font-family:Nunito;src:url(../latin.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:Nunito;src:url(../cyrillic.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0400-04FF}
+*{box-sizing:border-box}
+html{color:#243f5f;background:#fff;font:600 100%/1.57 Nunito,system-ui,sans-serif}
+html.translated[lang=ru] :is(.brand,nav,main,footer)>[lang=en],
+html.translated[lang=en] :is(.brand,nav,main,footer)>[lang=ru]{display:none}
+article{scroll-margin-top:12rem}
+body{margin:0;overflow-wrap:anywhere}
+a{color:#005fa9;text-decoration-thickness:.08em;text-underline-offset:.16em}
+a:hover{text-decoration-thickness:.14em}
+:focus-visible{outline:3px solid #713cb5;outline-offset:4px;border-radius:.3rem}
+header,footer,.hero{width:min(calc(100% - 2rem),57rem);margin-inline:auto}
+header,.brand,nav,.language,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+header{padding:1.2rem 0}
+.brand{gap:.75rem;color:#123865;font-size:1.35rem;letter-spacing:-.035em;font-weight:1000;text-decoration:none}
+.brand img{display:block;border-radius:29%;box-shadow:0 2px 4px #0b408329}
+nav{gap:1.5rem}
+nav a,footer a{display:inline-flex;gap:.4rem;align-items:center;min-height:44px;font-weight:800}
+.language{padding:.35rem .85rem;border:1px solid #afcde4;border-radius:2rem;text-decoration:none}
+.language:hover{background:#e9f7ff}
+.language svg{width:1.15rem;height:1.15rem;flex:none}
+.hero{background:linear-gradient(90deg,#e5f5ff 5%,#e5f5fff5 46%,#e5f5ff00 83%),url(../wide.webp) center 24%/cover;position:relative;isolation:isolate;display:flex;min-height:13rem;flex-direction:column;justify-content:center;border-radius:1.8rem;padding:2rem clamp(1.2rem,5vw,3.8rem)}
+.hero img{position:absolute;right:9%;bottom:6%;height:90%;width:auto;max-width:23%;object-fit:contain;z-index:-1;filter:drop-shadow(0 .45rem .2rem #15488b40)}
+h1,h2,summary{color:#113c69;line-height:1.18}
+h1{margin:0;font-size:clamp(1.2rem,4.7vw,2.6rem);font-weight:1000;letter-spacing:-.035em;max-width:74%}
+.hero p{margin:.6rem 0 0;color:#315779;font-weight:800;font-size:.98rem;max-width:68%}
+.copy{width:min(calc(100% - 2.75rem),45rem);margin:2.1rem auto 3rem;font-size:1.09rem}
+h2{font-size:1.4rem;letter-spacing:-.018em;margin:2rem 0 .65rem;font-weight:950}
+p{margin:.8rem 0}
+ul{margin:.7rem 0;padding-left:1.25rem}
+li{margin:.5rem 0;padding-left:.25rem}
+li::marker{color:#1377b2}
+strong{font-weight:900}
+.lead{font-size:1.2rem;color:#123865;font-weight:750;line-height:1.48}
+.email{font-size:1.21rem;font-weight:900}
+details{border-top:1px solid #d6e6f2}
+details:last-of-type{border-bottom:1px solid #d6e6f2}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none;padding:1rem 0;font-weight:850;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:.56rem;height:.56rem;border:solid #116ba9;border-width:0 .15rem .15rem 0;transform:rotate(45deg);margin-right:.35rem}
+details[open] summary:after{transform:rotate(225deg)}
+summary:hover{color:#005fa9}
+details p{margin:0 0 1.2rem}
+footer{padding:1rem 0 2rem;border-top:1px solid #d6e6f2;font-size:.98rem}
+@media(max-width:42rem){
+  header{padding:1rem 0}
+  .brand{font-size:1.1rem;gap:.5rem}
+  nav .related{display:none}
+  .language{font-size:.95rem;padding:.25rem .7rem}
+  .hero{min-height:11.5rem;background:linear-gradient(0deg,#e5f5ff 0%,#e5f5fff5 46%,#e5f5ff00 90%),url(../wide.webp) center 5%/cover;justify-content:flex-end;padding:5.8rem 1.2rem 1.2rem;border-radius:1.2rem}
+  .hero img{height:5.7rem;max-width:28%;bottom:auto;top:.28rem;right:7%}
+  h1{font-size:clamp(1.18rem,6.5vw,2rem);max-width:none}
+  .hero p{max-width:none;font-size:.9rem;margin-top:.35rem}
+  .copy{font-size:1.02rem;margin:1.6rem auto 2rem}
+  .lead,.email{font-size:1.1rem}
+  h2{font-size:1.26rem;margin-top:1.75rem}
+  footer{justify-content:flex-start;column-gap:1.4rem;row-gap:0}
+}
+@media(max-width:22rem){.brand img{width:36px;height:36px}.language svg{display:none}}
+@media print{header,footer,.hero img{display:none}.hero{padding:0;min-height:auto}.copy,.hero{width:100%}a{color:inherit}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../icon-192.png" alt="" width="44" height="44"><span lang="ru">Один коврик</span><span lang="en">One Mat</span></a>
+  <nav>
+    <a class="related" lang="ru" href="../support/">Поддержка</a>
+    <a class="related" lang="en" href="../support/#en">Support</a>
+    <a class="language" lang="ru" hreflang="en" href="#en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span lang="en">English</span></a>
+    <a class="language" lang="en" hreflang="ru" href="#ru"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span lang="ru">Русский</span></a>
+  </nav>
+</header>
+<main>
+<article lang="ru" id="ru">
+  <div class="hero">
+    <h1>Политика конфиденциальности</h1>
+    <p>Один коврик · 30 декабря 2026</p>
+    <img alt="" src="../penguin.webp">
+  </div>
+  <div class="copy">
+    <p class="lead">В приложениях «Один коврик» для iPhone и Android можно играть без интернета и без аккаунта. Игра сохраняет прогресс на устройстве. У разработчика Mirariel нет доступа к вашим сохранениям.</p>
+    <h2>Что хранится на устройстве</h2>
+    <p>Чтобы вы могли продолжить игру, приложение запоминает текущую трассу, число пройденных трасс, язык и настройку звука. Для отметки «Трасса дня» оно использует дату на устройстве и сохраняет до двух последних дат побед в ежедневных заездах.</p>
+    <p>Мобильные приложения не собирают и не передают персональные данные, не обращаются к игровому серверу и не передают сохранения другим компаниям. В игре нет рекламы, аналитики, отслеживания и покупок.</p>
+    <h2>Как удалить сохранения</h2>
+    <p>Сохранения остаются в хранилище приложения или браузера до их замены или удаления. В каждой версии игры свой прогресс. Игра не синхронизирует его между устройствами.</p>
+    <ul>
+      <li><strong>iPhone.</strong> Удалите приложение вместе с его данными. Сгрузка приложения сохраняет данные.</li>
+      <li><strong>Android.</strong> Очистите хранилище игры в настройках приложений или удалите игру.</li>
+      <li><strong>В браузере.</strong> Закройте игру и удалите данные сайта <bdi>m1rariel.github.io</bdi>. Это может затронуть и другие страницы на этом домене.</li>
+    </ul>
+    <p>У Mirariel нет серверной копии, из которой можно было бы восстановить прогресс.</p>
+    <h2>Веб-версия и этот сайт</h2>
+    <p>Браузер хранит настройки и прогресс локально. Для игры без сети он также может сохранить копии игровых файлов. Сама игра не отправляет сохранения на сайт.</p>
+    <p>Веб-игра, эта политика и страница поддержки размещены на GitHub Pages. При открытии страниц по сети GitHub записывает IP-адрес посетителя в целях безопасности. Подробнее об этом рассказывают <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">документация GitHub Pages</a> и <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">политика конфиденциальности GitHub</a>.</p>
+    <h2>Если вы пишете в поддержку</h2>
+    <p>Обращение добровольное. Mirariel получает ваш адрес электронной почты, текст письма и приложенные файлы, чтобы разобраться в вопросе и ответить. Письма проходят через почтовые службы отправителя и получателя, включая Gmail, и остаются в почтовом ящике до удаления. Не отправляйте пароли, платёжные данные или другую чувствительную информацию.</p>
+    <p>По вопросам конфиденциальности, для отзыва согласия на дальнейшую переписку или запроса на её удаление напишите Mirariel. Удаление игры не удаляет письма.</p>
+    <a class="email" href="mailto:medved0170.aab@gmail.com">medved0170.aab@gmail.com</a>
+  </div>
+</article>
+<article lang="en" id="en">
+  <div class="hero">
+    <h1>Privacy policy</h1>
+    <p>One Mat · December 30, 2026</p>
+    <img alt="" src="../penguin.webp">
+  </div>
+  <div class="copy">
+    <p class="lead">You can play One Mat on iPhone and Android without an internet connection or an account. The game saves progress on your device. Mirariel, the developer, cannot access your saves.</p>
+    <h2>What stays on your device</h2>
+    <p>To let you pick up where you left off, the game remembers your current track, the number of tracks completed, language and sound settings. It uses your device’s date for the daily race and remembers up to two recent daily win dates to mark completed races.</p>
+    <p>The mobile apps do not collect or transmit personal data, connect to a game server or share saves with other companies. The game has no ads, analytics, tracking or in-app purchases.</p>
+    <h2>How to delete your saves</h2>
+    <p>Saved data stays in app or browser storage until it is replaced or deleted. Each version keeps its own progress. The game does not sync progress between devices.</p>
+    <ul>
+      <li><strong>iPhone.</strong> Delete the app and its data. Offloading the app keeps its data.</li>
+      <li><strong>Android.</strong> Clear the game’s storage in your app settings or uninstall the game.</li>
+      <li><strong>Browser.</strong> Close the game and clear site data for <bdi>m1rariel.github.io</bdi>. This may also affect other pages on this domain.</li>
+    </ul>
+    <p>Mirariel has no server copy from which to restore your progress.</p>
+    <h2>Web game and website</h2>
+    <p>Your browser stores settings and progress locally. It may also cache game files for offline play. The game does not send saves to the website.</p>
+    <p>GitHub Pages hosts the web game, this policy and the support page. When you visit these pages online, GitHub logs your IP address for security. See the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages documentation</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <h2>If you contact support</h2>
+    <p>Emailing support is optional. Mirariel receives your email address, message and any attachments to investigate your question and reply. The sender’s and recipient’s email providers, including Gmail, process these messages. Messages remain in the mailbox until deleted. Please leave out passwords, payment details and other sensitive information.</p>
+    <p>Email Mirariel with privacy questions, to withdraw consent to further correspondence or to request deletion of your messages. Deleting the game does not delete emails.</p>
+    <a class="email" href="mailto:medved0170.aab@gmail.com">medved0170.aab@gmail.com</a>
+  </div>
+</article>
+</main>
+<footer>
+  <span>Mirariel</span>
+  <a lang="ru" href="../support/">Поддержка</a>
+  <a lang="en" href="../support/#en">Support</a>
+  <a lang="ru" href="../">Играть</a>
+  <a lang="en" href="../">Play</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6fbff">
+<meta name="description" content="Поддержка игры «Один коврик», контакты Mirariel и ответы на частые вопросы. One Mat support.">
+<title>Поддержка · Один коврик</title>
+<link rel="canonical" href="https://m1rariel.github.io/one-mat/support/">
+<link rel="icon" href="../icon-192.png">
+<script>
+function showLanguage() {
+  const en = location.hash === '#en'
+  document.documentElement.lang = en ? 'en' : 'ru'
+  document.documentElement.classList.add('translated')
+  document.title = en ? 'Support · One Mat' : 'Поддержка · Один коврик'
+}
+showLanguage()
+window.addEventListener('hashchange', () => {
+  showLanguage()
+  window.scrollTo(0, 0)
+})
+</script>
+<style>
+@font-face{font-family:Nunito;src:url(../latin.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+@font-face{font-family:Nunito;src:url(../cyrillic.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0400-04FF}
+*{box-sizing:border-box}
+html{color:#243f5f;background:#fff;font:600 100%/1.57 Nunito,system-ui,sans-serif}
+html.translated[lang=ru] :is(.brand,nav,main,footer)>[lang=en],
+html.translated[lang=en] :is(.brand,nav,main,footer)>[lang=ru]{display:none}
+article{scroll-margin-top:12rem}
+body{margin:0;overflow-wrap:anywhere}
+a{color:#005fa9;text-decoration-thickness:.08em;text-underline-offset:.16em}
+a:hover{text-decoration-thickness:.14em}
+:focus-visible{outline:3px solid #713cb5;outline-offset:4px;border-radius:.3rem}
+header,footer,.hero{width:min(calc(100% - 2rem),57rem);margin-inline:auto}
+header,.brand,nav,.language,footer{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+header{padding:1.2rem 0}
+.brand{gap:.75rem;color:#123865;font-size:1.35rem;letter-spacing:-.035em;font-weight:1000;text-decoration:none}
+.brand img{display:block;border-radius:29%;box-shadow:0 2px 4px #0b408329}
+nav{gap:1.5rem}
+nav a,footer a{display:inline-flex;gap:.4rem;align-items:center;min-height:44px;font-weight:800}
+.language{padding:.35rem .85rem;border:1px solid #afcde4;border-radius:2rem;text-decoration:none}
+.language:hover{background:#e9f7ff}
+.language svg{width:1.15rem;height:1.15rem;flex:none}
+.hero{background:linear-gradient(90deg,#e5f5ff 5%,#e5f5fff5 46%,#e5f5ff00 83%),url(../wide.webp) center 24%/cover;position:relative;isolation:isolate;display:flex;min-height:13rem;flex-direction:column;justify-content:center;border-radius:1.8rem;padding:2rem clamp(1.2rem,5vw,3.8rem)}
+.hero img{position:absolute;right:9%;bottom:6%;height:90%;width:auto;max-width:23%;object-fit:contain;z-index:-1;filter:drop-shadow(0 .45rem .2rem #15488b40)}
+h1,h2,summary{color:#113c69;line-height:1.18}
+h1{margin:0;font-size:clamp(1.2rem,4.7vw,2.6rem);font-weight:1000;letter-spacing:-.035em;max-width:74%}
+.hero p{margin:.6rem 0 0;color:#315779;font-weight:800;font-size:.98rem;max-width:68%}
+.copy{width:min(calc(100% - 2.75rem),45rem);margin:2.1rem auto 3rem;font-size:1.09rem}
+h2{font-size:1.4rem;letter-spacing:-.018em;margin:2rem 0 .65rem;font-weight:950}
+p{margin:.8rem 0}
+ul{margin:.7rem 0;padding-left:1.25rem}
+li{margin:.5rem 0;padding-left:.25rem}
+li::marker{color:#1377b2}
+strong{font-weight:900}
+.lead{font-size:1.2rem;color:#123865;font-weight:750;line-height:1.48}
+.email{font-size:1.21rem;font-weight:900}
+details{border-top:1px solid #d6e6f2}
+details:last-of-type{border-bottom:1px solid #d6e6f2}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none;padding:1rem 0;font-weight:850;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:.56rem;height:.56rem;border:solid #116ba9;border-width:0 .15rem .15rem 0;transform:rotate(45deg);margin-right:.35rem}
+details[open] summary:after{transform:rotate(225deg)}
+summary:hover{color:#005fa9}
+details p{margin:0 0 1.2rem}
+footer{padding:1rem 0 2rem;border-top:1px solid #d6e6f2;font-size:.98rem}
+@media(max-width:42rem){
+  header{padding:1rem 0}
+  .brand{font-size:1.1rem;gap:.5rem}
+  nav .related{display:none}
+  .language{font-size:.95rem;padding:.25rem .7rem}
+  .hero{min-height:11.5rem;background:linear-gradient(0deg,#e5f5ff 0%,#e5f5fff5 46%,#e5f5ff00 90%),url(../wide.webp) center 5%/cover;justify-content:flex-end;padding:5.8rem 1.2rem 1.2rem;border-radius:1.2rem}
+  .hero img{height:5.7rem;max-width:28%;bottom:auto;top:.28rem;right:7%}
+  h1{font-size:clamp(1.18rem,6.5vw,2rem);max-width:none}
+  .hero p{max-width:none;font-size:.9rem;margin-top:.35rem}
+  .copy{font-size:1.02rem;margin:1.6rem auto 2rem}
+  .lead,.email{font-size:1.1rem}
+  h2{font-size:1.26rem;margin-top:1.75rem}
+  footer{justify-content:flex-start;column-gap:1.4rem;row-gap:0}
+}
+@media(max-width:22rem){.brand img{width:36px;height:36px}.language svg{display:none}}
+@media print{header,footer,.hero img{display:none}.hero{padding:0;min-height:auto}.copy,.hero{width:100%}a{color:inherit}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../icon-192.png" alt="" width="44" height="44"><span lang="ru">Один коврик</span><span lang="en">One Mat</span></a>
+  <nav>
+    <a class="related" lang="ru" href="../privacy/">Политика конфиденциальности</a>
+    <a class="related" lang="en" href="../privacy/#en">Privacy policy</a>
+    <a class="language" lang="ru" hreflang="en" href="#en"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span lang="en">English</span></a>
+    <a class="language" lang="en" hreflang="ru" href="#ru"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span lang="ru">Русский</span></a>
+  </nav>
+</header>
+<main>
+<article lang="ru" id="ru">
+  <div class="hero">
+    <h1>Поддержка</h1>
+    <p>Один коврик · Mirariel</p>
+    <img alt="" src="../fox.webp">
+  </div>
+  <div class="copy">
+    <p class="lead">Игра зависла, пропал звук или есть идея для новой трассы? Напишите разработчику Mirariel.</p>
+    <a class="email" href="mailto:medved0170.aab@gmail.com">medved0170.aab@gmail.com</a>
+    <p>Если что-то не работает, укажите, где вы играете — на iPhone, Android или в браузере. Добавьте номер трассы и опишите, что произошло. Если прикладываете снимок экрана, скройте личные данные.</p>
+    <h2>Частые вопросы</h2>
+    <details>
+      <summary>Как обогнать пингвина?</summary>
+      <p>Нажмите на плюс в общей точке маршрутов и выберите «Старт». Коврик замедляет обоих на единицу. Ищите место, после которого зелёный спуск вернёт скорость лисёнку раньше, чем пингвину. После финиша откройте «Разбор», чтобы сравнить время на участках. Ничья не открывает следующую трассу.</p>
+    </details>
+    <details>
+      <summary>Где мой прогресс?</summary>
+      <p>Откройте «Меню» → «Все трассы» в том же приложении или браузере, где вы играли раньше. Сохранения хранятся на устройстве отдельно для каждой версии. Если не удаётся сохранить игру, проверьте свободное место и разрешите браузеру хранить данные сайта. Не удаляйте игру и не очищайте данные сайта — серверной копии нет.</p>
+    </details>
+    <details>
+      <summary>Как играть без интернета?</summary>
+      <p>В мобильных приложениях все трассы уже на устройстве. Веб-версию сначала откройте с интернетом и дождитесь загрузки. Если вы добавили игру на экран «Домой», первый раз запустите её с этого значка при подключении к сети. Если браузер очистил кэш, снова откройте игру с интернетом.</p>
+    </details>
+    <details>
+      <summary>Почему не обновилась трасса дня?</summary>
+      <p>Игра выбирает трассу по местной дате на устройстве. Проверьте дату и часовой пояс. Закончите текущий заезд и заново откройте «Меню» → «Трасса дня».</p>
+    </details>
+    <details>
+      <summary>Как поменять язык или включить звук?</summary>
+      <p>Нажмите кнопку меню в левом верхнем углу, затем «Язык» или «Language». Звук переключается кнопкой с динамиком справа вверху. Если звука нет, проверьте громкость мультимедиа и беззвучный режим устройства.</p>
+    </details>
+    <details>
+      <summary>Игра не открывается. Что проверить?</summary>
+      <p>Закройте игру и запустите её снова. Для веб-версии обновите браузер и проверьте соединение. На Android проверьте обновления Android System WebView и Chrome. Если проблема осталась, напишите нам, указав модель устройства и версию системы.</p>
+    </details>
+  </div>
+</article>
+<article lang="en" id="en">
+  <div class="hero">
+    <h1>Support</h1>
+    <p>One Mat · Mirariel</p>
+    <img alt="" src="../fox.webp">
+  </div>
+  <div class="copy">
+    <p class="lead">Did the game freeze? Is the sound missing? Have an idea for a track? Email Mirariel, the developer.</p>
+    <a class="email" href="mailto:medved0170.aab@gmail.com">medved0170.aab@gmail.com</a>
+    <p>If something went wrong, tell us whether you were playing on iPhone, Android or in a browser. Include the track number and what happened. Please hide personal information in any screenshots.</p>
+    <h2>Frequently asked questions</h2>
+    <details>
+      <summary>How do I beat the penguin?</summary>
+      <p>Tap a plus where the routes meet, then tap Race. The mat slows both racers by one. Look for a spot where the next green boost will get the fox back up to speed before the penguin. Tap Details after the finish to compare section times. A tie does not unlock the next track.</p>
+    </details>
+    <details>
+      <summary>Where is my progress?</summary>
+      <p>Open Menu → Tracks in the same app or browser you used before. Each version stores its own progress on the device. If saving fails, check free space and allow your browser to store site data. Avoid deleting the app or clearing site data. There is no server backup.</p>
+    </details>
+    <details>
+      <summary>How can I play offline?</summary>
+      <p>The mobile apps include all tracks. For the web game, open it online first and wait for it to load. If you added the game to your Home Screen, launch it from that icon once while connected. If your browser clears its cache, open the game online again.</p>
+    </details>
+    <details>
+      <summary>Why hasn’t the daily race changed?</summary>
+      <p>The game uses your device’s local date. Check the date and time zone. Finish your current race, then reopen Menu → Daily race.</p>
+    </details>
+    <details>
+      <summary>How do I change the language or turn on sound?</summary>
+      <p>Open the top-left menu and tap Language or «Язык». Tap the speaker at the top right to toggle sound. If you still hear nothing, check your device’s media volume and silent mode.</p>
+    </details>
+    <details>
+      <summary>The game won’t open. What should I check?</summary>
+      <p>Close the game and reopen it. For the web game, update your browser and check your connection. On Android, check for updates to Android System WebView and Chrome. If this doesn’t help, email us with your device model and operating system version.</p>
+    </details>
+  </div>
+</article>
+</main>
+<footer>
+  <span>Mirariel</span>
+  <a lang="ru" href="../privacy/">Политика конфиденциальности</a>
+  <a lang="en" href="../privacy/#en">Privacy policy</a>
+  <a lang="ru" href="../">Играть</a>
+  <a lang="en" href="../">Play</a>
+</footer>
+</body>
+</html>
