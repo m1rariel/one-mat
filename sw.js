@@ -1,5 +1,5 @@
 const prefix = 'one-mat-' + self.registration.scope + '-'
-const current = prefix + '1.0.1'
+const current = prefix + '1.0.2'
 const files = [
   './', 'index.html', 'manifest.webmanifest', 'style.css', 'app.js', 'board.js', 'engine.js',
   'art.js', 'latin.woff2', 'cyrillic.woff2', 'fox.webp', 'penguin.webp', 'valley.webp',
