@@ -55,6 +55,7 @@ export function draw(level, selected, t, racing = false) {
   }
   nodes.innerHTML = items.join('')
   track.classList.toggle('running', racing)
+  track.classList.remove('finished')
   track.classList.toggle('ready', !racing && selected !== null)
   track.classList.toggle('long', n>5)
   sleds.forEach((el,i) => {
@@ -96,6 +97,7 @@ export function position(i, speeds, time) {
 
 // Mark the exact sections mentioned in the post-race explanation.
 export function highlight(result) {
+  track.classList.add('finished')
   if (result.pt===result.rt) return
   const fox = result.pt < result.rt
   const points = routes[fox ? 0 : 1]
